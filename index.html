@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KCM 2026 - Official Investment Proposal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-brand: #064E3B; /* Emerald Green */
+            --accent-vibrant: #F97316; /* Tangerine */
+            --bg-ultra-light: #F8FAFC; /* Slate 50 */
+            --text-deep: #0F172A; /* Midnight Slate */
+            --gold-soft: #F59E0B; /* Amber */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-ultra-light);
+            color: var(--text-deep);
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-brand { color: var(--primary-brand); }
+        .bg-brand { background-color: var(--primary-brand); }
+        .text-accent { color: var(--accent-vibrant); }
+        .bg-accent { background-color: var(--accent-vibrant); }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), 
+                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=2000');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .illustration-card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(15, 23, 42, 0.05);
+            aspect-ratio: 1/1;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        .illustration-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgba(6, 78, 59, 0.15);
+            border-color: var(--primary-brand);
+        }
+
+        .sponsor-tier-platinum {
+            background: linear-gradient(145deg, #064E3B, #065F46);
+            border: 2px solid var(--accent-vibrant);
+            box-shadow: 0 25px 50px -12px rgba(249, 115, 22, 0.25);
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .perspective-card {
+            transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .rundown-card {
+            background: white;
+            border-radius: 2rem;
+            padding: 2.5rem;
+            border: 1px solid rgba(6, 78, 59, 0.1);
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+        .rundown-card:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            border-color: var(--accent-vibrant);
+        }
+
+        /* Floating WhatsApp Button */
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            transition: all 0.3s ease;
+        }
+        .wa-float:hover {
+            transform: scale(1.1);
+            background-color: #128c7e;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281228684437" target="_blank" class="wa-float" title="Hubungi Kami di WhatsApp">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-2.135 0-4.328.941-5.731 2.47-1.488 1.622-2.113 3.844-1.714 6.089l-.507 1.854 1.903-.499c1.101.599 2.333.917 3.585.918h.005c4.132 0 7.495-3.363 7.495-7.495s-3.363-7.495-7.495-7.495c-.141-.001-.282-.001-.421-.001-.05 0-.1.001-.15.001zm.046 1.302c.113 0 .228 0 .344.001 3.412.001 6.192 2.781 6.192 6.192s-2.78 6.192-6.192 6.192c-1.125 0-2.23-.306-3.193-.884l-.229-.138-1.14.299.305-1.112-.152-.241c-.604-.956-.922-2.067-.922-3.199 0-3.353 2.684-6.088 6.037-6.11zm-2.434 2.14c-.131.003-.272.035-.411.107-.468.242-.716.711-.79 1.162-.188 1.123.231 2.33 1.01 3.134.78.803 1.938 1.411 3.17 1.411.419 0 .755-.132 1.01-.399.273-.287.399-.643.399-1.043 0-.142-.016-.254-.047-.35-.079-.241-.213-.418-.46-.532l-1.134-.523c-.225-.104-.442-.054-.604.09l-.478.432c-.114.103-.229.09-.344.032-.505-.253-.93-.585-1.284-.972-.34-.372-.589-.806-.757-1.275-.054-.15-.021-.281.074-.383l.403-.432c.15-.16.195-.367.124-.563l-.431-1.161c-.08-.214-.241-.358-.45-.41zm.014.195h.001c.081.021.127.067.152.133l.432 1.16c.026.071.014.135-.027.18l-.403.431c-.139.149-.199.362-.093.578.18.368.423.704.721 1.002.348.348.745.626 1.177.834.191.092.4.088.547-.044l.478-.432c.074-.066.166-.08.243-.044l1.134.522c.108.05.158.118.191.22.019.059.027.126.027.201 0 .285-.088.541-.274.737-.189.2-.429.288-.745.288-1.085 0-2.112-.524-2.822-1.254-.731-.754-1.157-1.812-1.015-2.658.055-.331.23-.655.539-.815.088-.046.183-.067.283-.067z"/></svg>
+        <span class="ml-2 text-sm font-bold uppercase tracking-widest hidden md:inline">WhatsApp Kami</span>
+    </a>
+
+    <!-- HERO SECTION -->
+    <header class="hero-bg min-h-screen flex items-center justify-center relative text-white px-6">
+        <div class="max-w-5xl w-full text-center z-10">
+            <!-- LOGO TERBARU KCM -->
+            <div class="mb-12 flex justify-center">
+                <div class="p-4 bg-white/10 backdrop-blur-2xl rounded-[2.5rem] border border-white/20 shadow-2xl floating">
+                    <img src="IMG-20260106-WA0032(1).jpg" alt="Logo KCM 2026" class="w-48 md:w-56 h-auto rounded-3xl" onerror="this.src='https://via.placeholder.com/200?text=KCM+Logo'">
+                </div>
+            </div>
+
+            <div class="mb-6 flex justify-center items-center space-x-4">
+                <span class="h-[2px] w-16 bg-accent"></span>
+                <p class="uppercase tracking-[0.5em] text-xs font-black text-accent">Investment Opportunity 2026</p>
+                <span class="h-[2px] w-16 bg-accent"></span>
+            </div>
+            <h1 class="text-7xl md:text-[150px] font-black leading-none mb-4 italic text-white">KCM</h1>
+            <h2 class="text-3xl md:text-6xl font-bold mb-8 uppercase tracking-tighter text-white">Kebumen Coffee Meets</h2>
+            <p class="text-xl md:text-2xl font-light italic mb-12 opacity-90 max-w-2xl mx-auto border-y border-white/10 py-6 text-white">
+                "Elevating the Standard, Grounding the Community"
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6 mt-12">
+                <div class="flex items-center justify-center space-x-3 bg-white/5 backdrop-blur-md px-10 py-4 rounded-full border border-white/10 text-white">
+                    <span class="font-bold tracking-widest uppercase text-xs">APRIL 10 - 12, 2026</span>
+                </div>
+                <div class="flex items-center justify-center space-x-3 bg-accent text-white px-10 py-4 rounded-full font-black text-xs tracking-widest uppercase shadow-xl shadow-orange-900/20 hover:scale-105 transition">
+                    Trio Mall Kebumen
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ILLUSTRATION GALLERY SECTION -->
+    <section class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-20 relative">
+            <div class="absolute -top-10 left-1/2 -translate-x-1/2 opacity-5 pointer-events-none">
+                 <img src="IMG-20260106-WA0032(1).jpg" alt="Logo KCM Watermark" class="w-40 grayscale">
+            </div>
+            <span class="text-brand font-black uppercase tracking-[0.4em] text-[10px] mb-4 block">Visual Experience</span>
+            <h2 class="text-5xl md:text-6xl font-black text-slate-900">Simfoni Kopi Kebumen.</h2>
+            <div class="w-20 h-1.5 bg-accent mx-auto mt-6"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            <div class="illustration-card text-brand">
+                <div class="w-24 h-24 mb-8">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 4H10C8.89543 4 8 4.89543 8 6V16C8 17.1046 8.89543 18 10 18H18C19.1046 18 20 17.1046 20 16V6C20 4.89543 19.1046 4 18 4Z" transform="rotate(-30 14 11)" />
+                        <path d="M6 10C6 10 3 11 3 13C3 15 6 16 6 16" transform="rotate(-30 14 11)" />
+                        <path d="M7 16L3 20M3 20C4 21 6 21 7 20" />
+                        <path d="M12 21C14 21 16 20 16 18C16 16 12 14 12 14C12 14 8 16 8 18C8 20 10 21 12 21Z" fill="currentColor" fill-opacity="0.1" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-slate-900 text-center">Latte Art</h3>
+                <p class="text-xs text-slate-500 leading-relaxed text-center">Kompetisi estetika visual kopi di mana barista melukis di atas permukaan susu.</p>
+            </div>
+            <div class="illustration-card text-accent">
+                <div class="w-24 h-24 mb-8">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 1h12M12 1v7M10 4l2 2 2-2"/>
+                        <path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-slate-900 text-center text-brand">Brewing Competition</h3>
+                <p class="text-xs text-slate-500 leading-relaxed text-center text-slate-500">Adu presisi menyeduh kopi manual di panggung utama.</p>
+            </div>
+            <div class="illustration-card text-gold-soft">
+                <div class="w-24 h-24 mb-8">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 11c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM13.5 10L5 18.5"/>
+                        <path d="M16 13.5c-3.038 0-5.5-2.462-5.5-5.5S12.962 2.5 16 2.5s5.5 2.462 5.5 5.5-2.462 5.5-5.5 5.5z"/>
+                        <path d="M12.5 11.5L4 20"/>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-slate-900 text-center text-brand">Cup Tester</h3>
+                <p class="text-xs text-slate-500 leading-relaxed text-center text-slate-500">Uji ketajaman sensorik dengan sendok cupping profesional.</p>
+            </div>
+            <div class="illustration-card text-slate-700">
+                <div class="w-24 h-24 mb-8">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 3h12l-2 18H8L6 3z" />
+                        <path d="M6 7h12" />
+                        <path d="M9 3V1.5h6V3" />
+                        <path d="M8 5h8" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-slate-900 text-center text-brand">Creative Challenge</h3>
+                <p class="text-xs text-slate-500 leading-relaxed text-center text-slate-500">Inovasi minuman kreatif dengan aksi shaker yang energetik.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VISION SECTION -->
+    <section class="pb-32 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-20 items-center bg-white p-12 md:p-20 rounded-[3rem] shadow-sm border border-slate-100">
+            <div class="order-2 lg:order-1">
+                <div class="relative p-12 bg-brand rounded-[2.5rem] text-white shadow-2xl">
+                    <h3 class="text-4xl font-black mb-8 italic text-white">Guyub DNA.</h3>
+                    <p class="text-lg opacity-90 leading-relaxed mb-10 text-white text-white">
+                        Kami percaya kebersamaan adalah fondasi untuk membangun standar kualitas kopi Kebumen yang diakui nasional.
+                    </p>
+                    <div class="flex items-center space-x-6 text-white">
+                        <div class="flex -space-x-3">
+                            <div class="w-12 h-12 rounded-full border-4 border-brand bg-accent"></div>
+                            <div class="w-12 h-12 rounded-full border-4 border-brand bg-gold-soft"></div>
+                            <div class="w-12 h-12 rounded-full border-4 border-brand bg-white/20"></div>
+                        </div>
+                        <p class="text-sm font-bold tracking-widest uppercase text-white">1.000+ Audiens Terkoneksi</p>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2">
+                <span class="text-brand font-black uppercase tracking-widest text-xs text-brand">Visi KCM 2026</span>
+                <h2 class="text-5xl font-black mt-6 mb-8 leading-tight">Membangun Standar,<br><span class="text-accent italic">Merangkul Komunitas.</span></h2>
+                <div class="space-y-6 text-slate-600 text-lg text-slate-600">
+                    <p>KCM 2026 menghadirkan <strong>16 juri profesional</strong> untuk menjamin kredibilitas mutlak. Brand Anda akan diposisikan sebagai pilar kemajuan industri kopi lokal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLUE TENT PROFILE SECTION -->
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="bg-brand/5 rounded-[3rem] p-12 md:p-20 overflow-hidden relative border border-brand/10">
+            <div class="absolute top-10 right-10 w-24 h-24 md:w-32 md:h-32 opacity-20 floating">
+                <img src="IMG-20260106-WA0032(1).jpg" alt="Logo KCM Baru" class="w-full h-auto rounded-2xl grayscale" onerror="this.src='https://via.placeholder.com/150?text=KCM'">
+            </div>
+            
+            <div class="max-w-3xl relative z-10 text-brand">
+                <span class="text-accent font-black uppercase tracking-[0.4em] text-[10px] mb-4 block text-accent">Meet the Organizer</span>
+                <h2 class="text-4xl md:text-5xl font-black text-brand mb-8 italic text-brand text-brand text-brand">Blue Tent Project.</h2>
+                <div class="text-slate-700 text-lg leading-relaxed space-y-6 text-slate-700 text-slate-700">
+                    <p>
+                        Blue Tent Project hadir dengan antusiasme membara untuk menggelar Kebumen Coffee Meets (KCM). Kami adalah kolektif penggerak komunitas yang lahir dari dorongan kolektif para pelaku industri kopi di Kebumen.
+                    </p>
+                    <p>
+                        Misi utama kami adalah menjadi wadah untuk mempererat tali persaudaraan antar-petani, roaster, hingga barista. Kami percaya bahwa melalui kolaborasi nyata, standar profesionalisme industri kopi regional dapat meningkat tajam dan bersaing di kancah nasional.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RUNDOWN SECTION -->
+    <section class="py-24 bg-slate-50 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-accent font-black uppercase tracking-widest text-xs mb-4 block text-accent">Event Timeline</span>
+                <h2 class="text-5xl font-black text-slate-900 italic">Rundown Kegiatan.</h2>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8 text-brand">
+                <div class="rundown-card">
+                    <div class="flex items-center justify-between mb-8 border-b border-slate-100 pb-4">
+                        <h3 class="text-2xl font-black text-brand italic">HARI 01</h3>
+                        <p class="text-xs font-bold text-slate-400">10 APRIL 2026</p>
+                    </div>
+                    <ul class="space-y-6">
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand">Opening Ceremony</p>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand text-brand">Press Conference</p>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand text-brand text-brand">Elimination Round</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rundown-card">
+                    <div class="flex items-center justify-between mb-8 border-b border-slate-100 pb-4">
+                        <h3 class="text-2xl font-black text-brand italic">HARI 02</h3>
+                        <p class="text-xs font-bold text-slate-400">11 APRIL 2026</p>
+                    </div>
+                    <ul class="space-y-6 text-brand">
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand">Coffee Workshop</p>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent text-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand text-brand">Semifinal Round</p>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent text-accent text-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand text-brand text-brand">Cup Taster Showdown</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rundown-card shadow-2xl border-brand text-brand">
+                    <div class="flex items-center justify-between mb-8 border-b border-slate-100 pb-4">
+                        <h3 class="text-2xl font-black text-brand italic">HARI 03</h3>
+                        <p class="text-xs font-bold text-slate-400">12 APRIL 2026</p>
+                    </div>
+                    <ul class="space-y-6 text-brand">
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent text-accent text-accent text-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand">Grand Finale</p>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent text-accent text-accent text-accent text-accent"></div>
+                            <p class="font-bold text-slate-800 text-brand text-brand">Coffee Sharing Session</p>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-2 h-2 rounded-full bg-accent text-accent text-accent text-accent text-accent text-accent"></div>
+                            <p class="font-bold text-accent text-accent text-accent text-accent text-accent">Awarding & Closing</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY STATS -->
+    <section class="bg-slate-900 py-24 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left text-white">
+            <div class="grid md:grid-cols-3 gap-16">
+                <div class="text-center">
+                    <h3 class="text-accent text-7xl font-black mb-4 italic text-accent">1k+</h3>
+                    <p class="text-white font-bold uppercase tracking-[0.3em] text-xs text-white text-white">Target Pengunjung</p>
+                </div>
+                <div class="text-center border-y md:border-y-0 md:border-x border-white/10 py-12 md:py-0">
+                    <h3 class="text-white text-7xl font-black mb-4 italic text-white text-white">8</h3>
+                    <p class="text-accent font-bold uppercase tracking-[0.3em] text-xs">Titik Baliho Kota</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-accent text-7xl font-black mb-4 italic text-accent">16</h3>
+                    <p class="text-white font-bold uppercase tracking-[0.3em] text-xs text-white text-white text-white text-white">Juri Profesional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INVESTMENT PACKAGES -->
+    <section class="py-32 px-6 max-w-7xl mx-auto text-brand">
+        <div class="text-center mb-24">
+            <h2 class="text-5xl md:text-6xl font-black mb-6 text-slate-900 text-slate-900 text-slate-900">Investasi Strategis</h2>
+            <p class="text-slate-500 italic text-xl">Menjadi bagian dari sejarah baru industri kopi Kebumen.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-10 items-stretch text-brand">
+            <div class="perspective-card bg-white p-12 rounded-[3rem] shadow-xl shadow-slate-200/50 border border-slate-100 flex flex-col text-brand text-brand text-brand">
+                <h3 class="text-2xl font-bold mb-3 text-slate-900">Silver Partner</h3>
+                <div class="text-4xl font-black text-brand mb-8 italic text-brand">Rp 15-25jt</div>
+                <ul class="space-y-5 mb-12 flex-grow text-slate-500 font-medium">
+                    <li class="flex items-center"><span class="text-brand mr-3">✔</span> Logo Merchandise Panitia</li>
+                    <li class="flex items-center"><span class="text-brand mr-3 text-brand">✔</span> Lokasi Booth Bazaar Utama</li>
+                    <li class="flex items-center"><span class="text-brand mr-3 text-brand text-brand">✔</span> Exposure Media Sosial</li>
+                </ul>
+                <button class="w-full py-5 bg-slate-50 text-slate-900 font-black rounded-2xl hover:bg-brand hover:text-white transition uppercase text-xs tracking-widest text-brand">Pilih Paket</button>
+            </div>
+
+            <div class="perspective-card sponsor-tier-platinum p-14 rounded-[4rem] text-white flex flex-col relative transform lg:scale-105 z-10 text-white text-white">
+                <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-accent text-white font-black px-10 py-2.5 rounded-full text-[10px] tracking-[0.3em] shadow-2xl shadow-orange-900/40">PRIORITAS UTAMA</div>
+                <h3 class="text-3xl font-bold mb-3 font-serif text-white">Platinum Partner</h3>
+                <div class="text-6xl font-black text-white mb-10 italic">Rp 75jt+</div>
+                <ul class="space-y-6 mb-14 flex-grow text-white/80 font-medium text-sm">
+                    <li class="flex items-start"><span class="text-accent mr-3">★</span> Sponsor Tunggal 4 Kompetisi</li>
+                    <li class="flex items-start"><span class="text-accent mr-3">★</span> Lead Coffee Sharing Session</li>
+                    <li class="flex items-start"><span class="text-accent mr-3 text-accent">★</span> Logo Dominan di Baliho & Trophy</li>
+                    <li class="text-white font-black italic border-l-4 border-accent pl-4 text-white">★ Eksklusivitas Branding Atrium</li>
+                </ul>
+                <button class="w-full py-6 bg-accent text-white font-black rounded-2xl shadow-2xl shadow-orange-900/40 hover:scale-105 transition uppercase text-xs tracking-widest text-white">JADI MITRA UTAMA</button>
+            </div>
+
+            <div class="perspective-card bg-white p-12 rounded-[3rem] shadow-xl shadow-slate-200/50 border border-slate-100 flex flex-col mt-10 lg:mt-0 text-brand">
+                <h3 class="text-2xl font-bold mb-3 text-slate-900">Gold Partner</h3>
+                <div class="text-4xl font-black text-brand mb-8 italic">Rp 30-50jt</div>
+                <ul class="space-y-5 mb-12 flex-grow text-slate-500 font-medium">
+                    <li class="flex items-center"><span class="text-brand mr-3">✔</span> Sponsor Tunggal Kategori</li>
+                    <li class="flex items-center"><span class="text-brand mr-3">✔</span> Hak Product Testing On-Stage</li>
+                    <li class="flex items-center"><span class="text-brand mr-3">✔</span> Booth Strategis Utama</li>
+                </ul>
+                <button class="w-full py-5 bg-slate-50 text-slate-900 font-black rounded-2xl hover:bg-brand hover:text-white transition uppercase text-xs tracking-widest text-brand">Pilih Paket</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER CONTACT WITH QR -->
+    <footer class="bg-slate-950 text-white py-32 text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center text-white">
+            <div class="mb-10 opacity-80 flex justify-center">
+                <img src="IMG-20260106-WA0032(1).jpg" alt="KCM Footer New" class="w-16 h-auto grayscale brightness-200" onerror="this.src='https://via.placeholder.com/100?text=KCM'">
+            </div>
+            
+            <div class="mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-4 font-serif italic text-white leading-tight">Titik Temu & Ruang Berbagi Cerita Dulur Kopi Kebumen</h2>
+                <p class="text-accent font-bold text-xl md:text-2xl tracking-wide">🤝 Mari Berkumpul & Berkolaborasi!</p>
+            </div>
+            
+            <div class="bg-white/5 p-12 md:p-16 rounded-[4rem] border border-white/10 flex flex-col md:flex-row items-center justify-between shadow-2xl">
+                <div class="text-left">
+                    <p class="text-accent font-black uppercase tracking-[0.4em] text-[10px] mb-4">Contact Person</p>
+                    <h3 class="text-4xl font-bold text-white">Nathan Cahya</h3>
+                    <p class="text-slate-400 mb-10 font-light tracking-widest uppercase text-white">BLUE TENT PROJECT</p>
+                    <div class="space-y-3">
+                        <p class="text-2xl font-bold tracking-tighter text-white">0812-2868-4437</p>
+                        <p class="text-slate-400 text-sm italic">nathancahya24@gmail.com</p>
+                    </div>
+                </div>
+                
+                <!-- QR WA Section with Error Handling -->
+                <div class="mt-16 md:mt-0 flex flex-col items-center">
+                    <div class="bg-white p-5 rounded-[2.5rem] floating shadow-[0_0_50px_rgba(255,255,255,0.1)] overflow-hidden">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://wa.me/6281228684437" 
+                             alt="QR WhatsApp" 
+                             class="w-40 h-40 object-contain"
+                             id="qrCodeImg"
+                             onerror="this.src='https://chart.googleapis.com/chart?chs=250x250&cht=qr&chl=https://wa.me/6281228684437&choe=UTF-8'; this.onerror=null;">
+                    </div>
+                    <p class="text-accent font-black text-[10px] tracking-[0.3em] mt-8 uppercase">Scan untuk WhatsApp</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>  
